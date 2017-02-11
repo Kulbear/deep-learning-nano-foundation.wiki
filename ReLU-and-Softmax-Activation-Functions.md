@@ -1,3 +1,5 @@
+You can find this article and source code at [my GitHub](https://github.com/Kulbear/deep-learning-nano-foundation)
+
 ## Refresher: The Sigmoid Function
 
 The sigmoid function has been widely used in machine learning intro materials, especially for the logistic regression and some basic neural network implementations. However, you may need to know that the sigmoid function is not your only choice for the activation function and it does have drawbacks.
@@ -16,7 +18,7 @@ Despite that, such a result from the derivate is easy to calculate and save time
 
 ![Visuals for the sigmoid function and its derivative](https://cloud.githubusercontent.com/assets/14886380/22743184/6c2cef4c-ee54-11e6-93f9-9febd1056ce1.png)
 
-For the backpropagation process in a neural network, it means that your errors will be squeezed by (at least) a quarter at each layer. Therefore, deeper your network is, more knowledge from the data will be "lost". Some “big” errors we get from the output layer might not be able to affect the synapses weight of a neuron in a relatively shallow layer much ("shallow" means it's close to the input layer).
+For the backpropagation process in a neural network, it means that your errors will be squeezed by (at least) a quarter at each layer. Therefore, deeper your network is, more knowledge from the data will be "lost". Some "big" errors we get from the output layer might not be able to affect the synapses weight of a neuron in a relatively shallow layer much ("shallow" means it's close to the input layer).
 
 Due to this, sigmoids have fallen out of favor as activations on hidden units.
 
@@ -36,7 +38,7 @@ ReLU activations are the simplest non-linear activation function you can use, ob
 
 However, such a simple solution is not always a perfect solution. From [Andrej Karpathy's CS231n course](http://cs231n.github.io/neural-networks-1/#nn):
 
-> Unfortunately, ReLU units can be fragile during training and can “die”. For example, a large gradient flowing through a ReLU neuron could cause the weights to update in such a way that the neuron will never activate on any datapoint again. If this happens, then the gradient flowing through the unit will forever be zero from that point on. That is, the ReLU units can irreversibly die during training since they can get knocked off the data manifold. For example, you may find that as much as 40% of your network can be “dead” (i.e. neurons that never activate across the entire training dataset) if the learning rate is set too high. With a proper setting of the learning rate this is less frequently an issue.
+> Unfortunately, ReLU units can be fragile during training and can "die". For example, a large gradient flowing through a ReLU neuron could cause the weights to update in such a way that the neuron will never activate on any datapoint again. If this happens, then the gradient flowing through the unit will forever be zero from that point on. That is, the ReLU units can irreversibly die during training since they can get knocked off the data manifold. For example, you may find that as much as 40% of your network can be "dead" (i.e. neurons that never activate across the entire training dataset) if the learning rate is set too high. With a proper setting of the learning rate this is less frequently an issue.
 
 ----
 
@@ -77,3 +79,5 @@ The softmax can be used for any number of classes. It's also used for hundreds a
 - [ImageNet Classification with Deep Convolutional
 Neural Networks](http://www.cs.toronto.edu/~fritz/absps/imagenet.pdf)
 - [The MNIST database by Yann LeCun](http://yann.lecun.com/exdb/mnist/)
+
+Thanks for reading. If you find any mistake / typo in this blog, please don't hesitate to let me know, you can reach me by email: jyang7[at]ualberta.ca
